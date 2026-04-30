@@ -1,0 +1,318 @@
+{
+  "timestamp": "2026-04-30T20:39:09.668918",
+  "event": "FOMC Post-Meeting Monitor",
+  "shock": {
+    "timestamp": "2026-04-30T20:39:08.209369",
+    "btc_price": 76285.5,
+    "btc_chg_24h": -0.999,
+    "eth_price": 2265.15,
+    "eth_chg_24h": -1.956,
+    "top_volatile": [
+      {
+        "s": "PUMPBTCUSDT",
+        "chg": -36.121,
+        "vol": 15921328.33412
+      },
+      {
+        "s": "SKYAIUSDT",
+        "chg": 32.065,
+        "vol": 714314432.43365
+      },
+      {
+        "s": "NFPUSDT",
+        "chg": -28.815,
+        "vol": 12594881.401343
+      },
+      {
+        "s": "BSBUSDT",
+        "chg": -26.179,
+        "vol": 673322556.93821
+      },
+      {
+        "s": "VICUSDT",
+        "chg": -24.64,
+        "vol": 8279840.11779
+      },
+      {
+        "s": "BIOUSDT",
+        "chg": 23.731,
+        "vol": 302152414.4751
+      },
+      {
+        "s": "JCTUSDT",
+        "chg": -23.603,
+        "vol": 9644190.178672
+      },
+      {
+        "s": "AIOTUSDT",
+        "chg": 21.868,
+        "vol": 207992135.46659
+      },
+      {
+        "s": "LUMIAUSDT",
+        "chg": -19.375,
+        "vol": 35258885.455773
+      },
+      {
+        "s": "AKEUSDT",
+        "chg": 19.365,
+        "vol": 8698769.5050508
+      }
+    ],
+    "top_volume": [
+      {
+        "s": "BTCUSDT",
+        "price": 76285.5,
+        "chg": -0.999,
+        "vol": 12787212852.23
+      },
+      {
+        "s": "ETHUSDT",
+        "price": 2265.15,
+        "chg": -1.956,
+        "vol": 10841525556.15
+      },
+      {
+        "s": "SOLUSDT",
+        "price": 83.27,
+        "chg": -0.928,
+        "vol": 1825834216.1714
+      },
+      {
+        "s": "XAUUSDT",
+        "price": 4634.94,
+        "chg": 1.696,
+        "vol": 1703693158.4
+      },
+      {
+        "s": "CLUSDT",
+        "price": 105.38,
+        "chg": 1.473,
+        "vol": 1680271567.7371
+      },
+      {
+        "s": "DOGEUSDT",
+        "price": 0.10666,
+        "chg": -0.253,
+        "vol": 1516304969.10417
+      },
+      {
+        "s": "XAGUSDT",
+        "price": 73.7,
+        "chg": 1.683,
+        "vol": 998036469.2321
+      },
+      {
+        "s": "SKYAIUSDT",
+        "price": 0.32381,
+        "chg": 32.065,
+        "vol": 714314432.43365
+      },
+      {
+        "s": "BSBUSDT",
+        "price": 0.57087,
+        "chg": -26.179,
+        "vol": 673322556.93821
+      },
+      {
+        "s": "XRPUSDT",
+        "price": 1.3726,
+        "chg": -0.529,
+        "vol": 620939313.2489
+      }
+    ],
+    "total_pos_fr": 0,
+    "total_neg_fr": 0
+  },
+  "funding_shift": {
+    "neg_count": 115,
+    "pos_count": 477,
+    "most_neg": [
+      [
+        "HIGHUSDT",
+        -0.00514439
+      ],
+      [
+        "MEGAUSDT",
+        -0.00485972
+      ],
+      [
+        "APEUSDT",
+        -0.00152289
+      ],
+      [
+        "ALLUSDT",
+        -0.00132658
+      ],
+      [
+        "CHIPUSDT",
+        -0.0012101
+      ]
+    ],
+    "most_pos": [
+      [
+        "CRCLUSDT",
+        0.001722
+      ],
+      [
+        "NVDAUSDT",
+        0.00106464
+      ],
+      [
+        "TSMUSDT",
+        0.00086547
+      ],
+      [
+        "GUAUSDT",
+        0.00083012
+      ],
+      [
+        "AIOTUSDT",
+        0.00082778
+      ]
+    ],
+    "just_turned_neg": [
+      {
+        "s": "EWJUSDT",
+        "prev": 0.0,
+        "curr": -8.13e-06
+      }
+    ],
+    "just_turned_pos": [
+      {
+        "s": "NOTUSDT",
+        "prev": -1.83e-06,
+        "curr": 1.55e-06
+      },
+      {
+        "s": "ETHFIUSDT",
+        "prev": -2.43e-06,
+        "curr": 9.6e-07
+      }
+    ]
+  },
+  "oi_surge": [
+    {
+      "s": "WCTUSDT",
+      "oi_chg": 0.0,
+      "vol": 2837084.49514,
+      "chg": -3.874
+    },
+    {
+      "s": "HOLOUSDT",
+      "oi_chg": 0.0,
+      "vol": 2499226.30563,
+      "chg": -1.391
+    },
+    {
+      "s": "SKYAIUSDT",
+      "oi_chg": 0.0,
+      "vol": 714313319.44925,
+      "chg": 31.992
+    },
+    {
+      "s": "JSTUSDT",
+      "oi_chg": 0.0,
+      "vol": 7317952.181232,
+      "chg": 1.26
+    },
+    {
+      "s": "BRUSDT",
+      "oi_chg": 0.0,
+      "vol": 7991635.66109,
+      "chg": 11.856
+    },
+    {
+      "s": "LINKUSDT",
+      "oi_chg": 0.0,
+      "vol": 109202225.052,
+      "chg": -1.049
+    },
+    {
+      "s": "SPKUSDT",
+      "oi_chg": 0.0,
+      "vol": 18471154.75808,
+      "chg": -5.922
+    },
+    {
+      "s": "GRTUSDT",
+      "oi_chg": 0.0,
+      "vol": 4915383.84516,
+      "chg": -2.297
+    },
+    {
+      "s": "CCUSDT",
+      "oi_chg": 0.0,
+      "vol": 5992492.95145,
+      "chg": 0.382
+    },
+    {
+      "s": "ATOMUSDT",
+      "oi_chg": 0.0,
+      "vol": 14481462.652,
+      "chg": -1.793
+    }
+  ],
+  "liquidation": {
+    "possible_liquidation_long": [
+      {
+        "s": "PUMPBTCUSDT",
+        "chg": -36.081,
+        "vol": 15921338.76013
+      },
+      {
+        "s": "NFPUSDT",
+        "chg": -28.754,
+        "vol": 12594904.94147
+      },
+      {
+        "s": "BSBUSDT",
+        "chg": -26.296,
+        "vol": 673330389.57728
+      },
+      {
+        "s": "LUMIAUSDT",
+        "chg": -19.354,
+        "vol": 35258899.109281
+      },
+      {
+        "s": "AVAAIUSDT",
+        "chg": -17.313,
+        "vol": 12318419.82732
+      }
+    ],
+    "possible_liquidation_short": [
+      {
+        "s": "SKYAIUSDT",
+        "chg": 32.065,
+        "vol": 714314432.43365
+      },
+      {
+        "s": "BIOUSDT",
+        "chg": 23.731,
+        "vol": 302152414.4751
+      },
+      {
+        "s": "AIOTUSDT",
+        "chg": 21.868,
+        "vol": 207992135.46659
+      },
+      {
+        "s": "INTCUSDT",
+        "chg": 12.622,
+        "vol": 92576581.5901
+      },
+      {
+        "s": "NAORISUSDT",
+        "chg": 9.852,
+        "vol": 220412917.92802
+      }
+    ]
+  },
+  "tools": [
+    "market_shock",
+    "fr_shift",
+    "oi_surge",
+    "liquidation"
+  ]
+}

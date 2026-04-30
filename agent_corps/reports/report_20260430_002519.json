@@ -1,0 +1,49 @@
+{
+  "time": "2026-04-30T00:25:19.014735",
+  "task": "Agent军团巡检",
+  "agents": 5,
+  "success": 4,
+  "failed": 1,
+  "results": [
+    {
+      "agent": "analyst",
+      "name": "📊 市场分析兵",
+      "status": "error",
+      "output": "[00:24:28] 📊 市场分析兵出动...\n",
+      "error": "/requests/sessions.py\", line 589, in request\n    resp = self.send(prep, **send_kwargs)\n  File \"/Users/mac/Library/Python/3.9/lib/python/site-packages/requests/sessions.py\", line 703, in send\n    r = adapter.send(request, **kwargs)\n  File \"/Users/mac/Library/Python/3.9/lib/python/site-packages/requests/adapters.py\", line 690, in send\n    raise ReadTimeout(e, request=request)\nrequests.exceptions.ReadTimeout: HTTPSConnectionPool(host='fapi.binance.com', port=443): Read timed out. (read timeout=30)\n",
+      "timestamp": "2026-04-30T00:24:58.606702"
+    },
+    {
+      "agent": "risk_manager",
+      "name": "🛡️ 风控兵",
+      "status": "ok",
+      "output": "[00:24:58] 🛡️ 风控兵出动...\n  风险等级: LOW\n  当前无持仓 ✅\n  无风险警告 ✅\n",
+      "error": "",
+      "timestamp": "2026-04-30T00:24:58.666783"
+    },
+    {
+      "agent": "intel",
+      "name": "📰 情报侦察兵",
+      "status": "ok",
+      "output": "[00:24:58] 📰 情报侦察兵出动...\n  Binance合约数量: 0\n",
+      "error": "/Users/mac/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020\n  warnings.warn(\n",
+      "timestamp": "2026-04-30T00:25:18.868848"
+    },
+    {
+      "agent": "ops",
+      "name": "⚙️ 运维兵",
+      "status": "ok",
+      "output": "[00:25:18] ⚙️ 运维兵出动...\n  服务状态: ✅ server.py (进程数: 2)\n  日志: 2329 行 | 最近错误: 0 | 告警: 0\n  磁盘: 10% 已用 (可用: 398Gi)\n  ✅ positions.json: 0.0KB, 更新于1 day, 4:04:52前\n  ✅ trades.csv: 0.1KB, 更新于1 day, 4:04:52前\n  ✅ fr_snapshot.json: 14.6KB, 更新于0:07:53前\n  ✅ signals.json: 0.0KB, 更新于1 day, 4:04:52前\n  ✅ scanner.log: 128.7KB, 更新于0:00:08前\n",
+      "error": "",
+      "timestamp": "2026-04-30T00:25:18.985919"
+    },
+    {
+      "agent": "strategist",
+      "name": "💡 策略研究兵",
+      "status": "ok",
+      "output": "[00:25:19] 💡 策略研究兵出动...\n  当前参数: 杠杆3x | 仓位$15 | 止损3% | 止盈6%\n  OI阈值: 8% | 成交量门槛: $5\n  交易历史: 0 笔\n  💡 建议:\n    · 暂无交易记录，建议先观察信号触发频率\n    · 当前OI阈值 8.0% 偏高，可考虑降至5%增加信号\n    · 最大持仓2个，风险较分散，可考虑增至3个提高利用率\n",
+      "error": "",
+      "timestamp": "2026-04-30T00:25:19.014694"
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "timestamp": "2026-04-30T00:27:15.111654",
+  "market": {
+    "top_gainers": [
+      {
+        "s": "ZEREBROUSDT",
+        "chg": 34.026,
+        "vol": 37587693.619964
+      },
+      {
+        "s": "SKYAIUSDT",
+        "chg": 33.476,
+        "vol": 537697862.91705
+      },
+      {
+        "s": "NAORISUSDT",
+        "chg": 32.183,
+        "vol": 125955472.15131
+      },
+      {
+        "s": "TACUSDT",
+        "chg": 31.632,
+        "vol": 131794620.077897
+      },
+      {
+        "s": "UBUSDT",
+        "chg": 18.233,
+        "vol": 45525690.2367
+      },
+      {
+        "s": "LUMIAUSDT",
+        "chg": 16.888,
+        "vol": 35705986.056301
+      },
+      {
+        "s": "SOLVUSDT",
+        "chg": 15.732,
+        "vol": 34330949.047284
+      },
+      {
+        "s": "AIOTUSDT",
+        "chg": 15.171,
+        "vol": 502638927.45237
+      },
+      {
+        "s": "OPENUSDT",
+        "chg": 12.857,
+        "vol": 23578984.6012
+      },
+      {
+        "s": "INTCUSDT",
+        "chg": 11.908,
+        "vol": 63601316.3497
+      }
+    ],
+    "top_losers": [
+      {
+        "s": "DEXEUSDT",
+        "chg": -14.42,
+        "vol": 34233057.11993
+      },
+      {
+        "s": "RAVEUSDT",
+        "chg": -14.756,
+        "vol": 92920961.52597
+      },
+      {
+        "s": "APEUSDT",
+        "chg": -15.344,
+        "vol": 80873685.9944
+      },
+      {
+        "s": "DOLOUSDT",
+        "chg": -15.852,
+        "vol": 16598500.91978
+      },
+      {
+        "s": "LYNUSDT",
+        "chg": -17.029,
+        "vol": 92557239.19347
+      },
+      {
+        "s": "GENIUSUSDT",
+        "chg": -17.202,
+        "vol": 18814649.6895
+      },
+      {
+        "s": "IRUSDT",
+        "chg": -23.167,
+        "vol": 59960132.31428
+      },
+      {
+        "s": "ZKJUSDT",
+        "chg": -33.486,
+        "vol": 602788019.549899
+      },
+      {
+        "s": "DAMUSDT",
+        "chg": -43.315,
+        "vol": 209897391.6177556
+      },
+      {
+        "s": "BSBUSDT",
+        "chg": -54.517,
+        "vol": 354303497.09986
+      }
+    ]
+  },
+  "funding": {
+    "negative_count": 192,
+    "positive_count": 391,
+    "most_negative": [
+      [
+        "PRLUSDT",
+        -0.00306655
+      ],
+      [
+        "SOLVUSDT",
+        -0.00185331
+      ],
+      [
+        "CHIPUSDT",
+        -0.00139349
+      ],
+      [
+        "API3USDT",
+        -0.00091508
+      ],
+      [
+        "MOVRUSDT",
+        -0.00076428
+      ]
+    ],
+    "most_positive": [
+      [
+        "AIGENSYNUSDT",
+        0.00073753
+      ],
+      [
+        "TRADOORUSDT",
+        0.00068616
+      ],
+      [
+        "BULLAUSDT",
+        0.00068164
+      ],
+      [
+        "XPTUSDT",
+        0.00066757
+      ],
+      [
+        "NAORISUSDT",
+        0.00063447
+      ]
+    ],
+    "newly_negative": [
+      {
+        "symbol": "KOMAUSDT",
+        "prev_fr": 4.953e-05,
+        "current_fr": -0.00010721
+      },
+      {
+        "symbol": "BIOUSDC",
+        "prev_fr": 3.5e-07,
+        "current_fr": -5.496e-05
+      },
+      {
+        "symbol": "YFIUSDT",
+        "prev_fr": 1.43e-06,
+        "current_fr": -2.032e-05
+      },
+      {
+        "symbol": "MINAUSDT",
+        "prev_fr": 8.03e-06,
+        "current_fr": -1.958e-05
+      },
+      {
+        "symbol": "KNCUSDT",
+        "prev_fr": 1.219e-05,
+        "current_fr": -1.393e-05
+      },
+      {
+        "symbol": "ONDOUSDT",
+        "prev_fr": 1.06e-06,
+        "current_fr": -8.28e-06
+      },
+      {
+        "symbol": "2ZUSDT",
+        "prev_fr": 5.02e-06,
+        "current_fr": -7.63e-06
+      },
+      {
+        "symbol": "ARBUSDT",
+        "prev_fr": 5.55e-06,
+        "current_fr": -6.58e-06
+      },
+      {
+        "symbol": "XTZUSDT",
+        "prev_fr": 5.48e-06,
+        "current_fr": -5.85e-06
+      },
+      {
+        "symbol": "1000CHEEMSUSDT",
+        "prev_fr": 2.7e-07,
+        "current_fr": -3.92e-06
+      }
+    ]
+  },
+  "oi_surge": [
+    {
+      "s": "1MBABYDOGEUSDT",
+      "oi_chg_pct": 0.0,
+      "vol": 5049181.4148451
+    },
+    {
+      "s": "MONUSDT",
+      "oi_chg_pct": 0.0,
+      "vol": 20733945.32288
+    },
+    {
+      "s": "IDUSDT",
+      "oi_chg_pct": 0.0,
+      "vol": 2666924.76837
+    },
+    {
+      "s": "PTBUSDT",
+      "oi_chg_pct": 0.0,
+      "vol": 1586553.0348023
+    },
+    {
+      "s": "LABUSDT",
+      "oi_chg_pct": 0.0,
+      "vol": 14805367.20655
+    },
+    {
+      "s": "ANKRUSDT",
+      "oi_chg_pct": 0.0,
+      "vol": 1448581.08033
+    },
+    {
+      "s": "TLMUSDT",
+      "oi_chg_pct": 0.0,
+      "vol": 1588064.609706
+    },
+    {
+      "s": "ZKCUSDT",
+      "oi_chg_pct": 0.0,
+      "vol": 6420217.77326
+    },
+    {
+      "s": "AINUSDT",
+      "oi_chg_pct": 0.0,
+      "vol": 3936143.61123
+    },
+    {
+      "s": "GOOGLUSDT",
+      "oi_chg_pct": 0.0,
+      "vol": 7203889.8876
+    }
+  ]
+}

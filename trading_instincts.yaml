@@ -1,0 +1,134 @@
+# ==========================================
+# 交易本能系统 (Trading Instincts)
+# 灵感: ECC Everything Claude Code 本能系统
+# 格式: 每条本能 = trigger + action + confidence
+# actions行使用逗号分隔的多字段格式
+# ==========================================
+
+---
+id: signal-drought
+name: 信号干旱适应
+trigger: "连续N次扫描零信号"
+domain: strategy
+confidence: 0.85
+params:
+  silence_threshold: 200
+  step: 1
+  max_steps: 4
+actions:
+  - target: MIN_OI_CHANGE_PCT, mode: subtract, value: 1.0
+  - target: MIN_VOLUME_USDT, mode: multiply, value: 0.8
+evidence:
+  - "长时间无信号说明市场不符合当前严格条件"
+  - "适度放松可捕获更多机会"
+
+---
+id: signal-burst
+name: 信号爆发响应
+trigger: "1小时内信号数超过阈值"
+domain: opportunity
+confidence: 0.75
+params:
+  burst_threshold: 3
+  step: 1
+  max_steps: 2
+actions:
+  - target: MAX_POSITIONS, mode: add, value: 1
+  - target: RISK_PER_TRADE, mode: add, value: 0.005
+evidence:
+  - "多币种同时触发信号说明市场有系统性机会"
+  - "信号密集期适当放大仓位可提高收益"
+
+---
+id: consecutive-loss
+name: 连亏自适应
+trigger: "连续亏损n笔"
+domain: risk
+confidence: 0.95
+params:
+  loss_count: 2
+actions:
+  - target: COOLDOWN_MINUTES, mode: multiply, value: 2.0
+  - target: RISK_PER_TRADE, mode: multiply, value: 0.5
+  - target: MIN_OI_CHANGE_PCT, mode: add, value: 2.0
+evidence:
+  - "连续亏损是策略失效的明确信号"
+  - "Freqtrade Protections建议冷却+缩小仓位"
+
+---
+id: volatility-surge
+name: 波动率预警
+trigger: "BTC 1小时波动率超过阈值"
+domain: market
+confidence: 0.80
+params:
+  volatility_threshold: 3.0
+actions:
+  - target: scan_interval, mode: set, value: 15
+  - target: STOP_LOSS_PCT, mode: multiply, value: 1.5
+evidence:
+  - "BTC波动传导至山寨币需要时间"
+  - "高波动时止损过窄容易被扫"
+
+---
+id: drawdown-protection
+name: 回撤保护
+trigger: "账户余额从峰值回撤超过阈值"
+domain: risk
+confidence: 0.95
+params:
+  drawdown_threshold: 10.0
+actions:
+  - target: RISK_PER_TRADE, mode: multiply, value: 0.5
+  - target: MAX_POSITIONS, mode: set, value: 1
+evidence:
+  - "大回撤需要缩小风险暴露"
+  - "保住本金才能继续交易"
+
+---
+id: balance-growth
+name: 余额增长加仓
+trigger: "账户余额增长超过阈值"
+domain: opportunity
+confidence: 0.70
+params:
+  growth_threshold: 10.0
+actions:
+  - target: RISK_PER_TRADE, mode: add, value: 0.005
+  - target: MAX_POSITIONS, mode: add, value: 1
+evidence:
+  - "复利加仓是Freqtrade建议的资金管理方式"
+  - "盈利时适当激进可加速增长"
+
+---
+id: event-awareness
+name: 大事件监控模式
+trigger: "即将发布重要经济数据"
+domain: market
+confidence: 0.70
+params:
+  check_hours: 2
+events:
+  - "FOMC"
+  - "CPI"
+  - "NFP"
+actions:
+  - target: scan_interval, mode: set, value: 10
+  - target: MIN_OI_CHANGE_PCT, mode: subtract, value: 2.0
+evidence:
+  - "FOMC/CPI等事件前后市场波动剧烈"
+  - "大事件是费率转向的高发期"
+
+---
+id: zero-position-anxiety
+name: 空仓焦虑缓解
+trigger: "长时间零持仓但信号充足"
+domain: psychology
+confidence: 0.60
+params:
+  idle_scans: 50
+  signal_count_needed: 2
+actions:
+  - target: MIN_OI_CHANGE_PCT, mode: subtract, value: 1.0
+evidence:
+  - "明明有信号却开不了仓，说明条件过严"

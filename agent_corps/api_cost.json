@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-04-30T19:29:37.751621",
+  "api_check": {
+    "status": "unknown",
+    "error": "No API key found"
+  },
+  "usage_estimate": {
+    "estimated_input_tokens_7d": 0,
+    "estimated_output_tokens_7d": 0,
+    "estimated_cost_usd": 0.0
+  },
+  "alert": false,
+  "alert_message": ""
+}

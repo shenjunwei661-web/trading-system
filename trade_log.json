@@ -1,0 +1,56 @@
+[
+  {
+    "time": "2026-04-30T03:22:12.899650",
+    "symbol": "EIGENUSDT",
+    "action": "OPEN",
+    "price": 0.1804,
+    "qty": 240.2,
+    "side": "BUY",
+    "oi_change": 12.428779210089882,
+    "fr": -5.9e-07,
+    "stop_loss": 0.17517142857142856,
+    "take_profit": 0.18911428571428573,
+    "margin": 14.44
+  },
+  {
+    "time": "2026-04-30T05:00:07.037598",
+    "symbol": "SUSDT",
+    "action": "OPEN",
+    "price": 0.04519,
+    "qty": 958.0,
+    "side": "BUY",
+    "oi_change": 8.200909893873282,
+    "fr": -8.9e-07,
+    "stop_loss": 0.04408321428571429,
+    "take_profit": 0.04703464285714286,
+    "margin": 14.44
+  },
+  {
+    "time": "2026-04-30T12:39:52.458058",
+    "symbol": "TONUSDT",
+    "action": "OPEN",
+    "price": 1.3058,
+    "qty": 33.1,
+    "side": "BUY",
+    "oi_change": 3.6089651699137115,
+    "fr": -2.4e-07,
+    "stop_loss": 1.2831714285714286,
+    "take_profit": 1.3435142857142857,
+    "margin": 14.44
+  },
+  {
+    "time": "2026-04-30T18:59:20.673317",
+    "symbol": "UBUSDT",
+    "action": "OPEN",
+    "price": 0.06333,
+    "qty": 305.0,
+    "side": "BUY",
+    "oi_change": 36.425711239707475,
+    "fr": -2.674e-05,
+    "stop_loss": 0.05726892857142857,
+    "take_profit": 0.07343178571428571,
+    "margin": 6.44,
+    "entry_method": "limit",
+    "tranches": 1
+  }
+]
